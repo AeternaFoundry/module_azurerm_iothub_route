@@ -8,5 +8,15 @@ resource "azurerm_iothub_route" "iothub_routes" {
   resource_group_name = each.value.resource_group_name
   source              = each.value.source
   condition           = each.value.condition
+
+  dynamic "timeouts" {
+    for_each = each.value.timeouts != null ? [each.value.timeouts] : []
+    content {
+      create = timeouts.value.create
+      delete = timeouts.value.delete
+      read   = timeouts.value.read
+      update = timeouts.value.update
+    }
+  }
 }
 
