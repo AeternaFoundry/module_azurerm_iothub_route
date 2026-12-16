@@ -86,7 +86,7 @@ EOT
         contains(["DeviceConnectionStateEvents", "DeviceJobLifecycleEvents", "DeviceLifecycleEvents", "DeviceMessages", "DigitalTwinChangeEvents", "Invalid", "TwinChangeEvents"], v.source)
       )
     ])
-    error_message = "must be one of: DeviceConnectionStateEvents, DeviceJobLifecycleEvents, DeviceLifecycleEvents, DeviceMessages, DigitalTwinChangeEvents, Invalid, TwinChangeEvents"
+    error_message = "must be one of: \"DeviceConnectionStateEvents\", \"DeviceJobLifecycleEvents\", \"DeviceLifecycleEvents\", \"DeviceMessages\", \"DigitalTwinChangeEvents\", \"Invalid\", \"TwinChangeEvents\""
   }
   validation {
     condition = alltrue([
